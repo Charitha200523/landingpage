@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charitha Landing Page</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    /* Global Styles */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(20, 20, 20, 0.85);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff3c6e;
+      text-shadow: 0 0 10px #ff3c6e;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+      background: linear-gradient(135deg, #1f1f2e, #0d0d0d);
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 15px;
+      color: #00f0ff;
+      text-shadow: 0 0 15px #00f0ff;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      color: #ccc;
+    }
+
+    .hero button {
+      padding: 12px 28px;
+      background-color: #ff3c6e;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: 0 0 15px #ff3c6e;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #ff6680;
+      box-shadow: 0 0 25px #ff6680;
+    }
+
+    /* Columns Section */
+    .columns {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 80px 40px;
+    }
+
+    .col-box {
+      background: #1a1a2e;
+      border-radius: 20px;
+      padding: 30px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 0 15px #00f0ff, 0 0 25px rgba(0,255,255,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .col-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px #ff3c6e, 0 0 35px rgba(255,60,110,0.3);
+    }
+
+    .col-box h3 {
+      margin-bottom: 15px;
+      color: #00f0ff;
+    }
+
+    .col-box p {
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    /* Split Section */
+    .section-split {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 100px 40px;
+      background: #0d0d0d;
+      gap: 30px;
+    }
+
+    .animated-box {
+      flex: 1;
+      min-width: 300px;
+      height: 300px;
+      border-radius: 20px;
+      background: linear-gradient(45deg, #ff3c6e, #00f0ff, #ff9c3c, #ff3c6e);
+      background-size: 400% 400%;
+      animation: gradientMove 8s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 25px #ff3c6e, 0 0 35px rgba(255,60,110,0.3);
+      position: relative;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .overlay-content {
+      position: absolute;
+      text-align: center;
+      color: #fff;
+      font-weight: 600;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    }
+
+    .section-split .content {
+      flex: 1;
+      min-width: 300px;
+      color: #ccc;
+    }
+
+    .section-split .content h3 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff;
+    }
+
+    .section-split .content p {
+      font-size: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(20, 20, 20, 0.85);
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      color: #aaa;
+      letter-spacing: 1px;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .section-split {
+        flex-direction: column;
+        text-align: center;
+      }
+      .animated-box, .section-split .content {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Charitha Landing Page</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Bring Your Ideas to Life</h2>
+    <p>Creating futuristic, neon-inspired digital experiences with modern web design.</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="columns">
+    <div class="col-box">
+      <h3>Modern Layouts</h3>
+      <p>Impressive, clean, and neon-accented designs for a futuristic look.</p>
+    </div>
+    <div class="col-box">
+      <h3>Creative UI</h3>
+      <p>Smooth animations, vibrant colors, and professional UI/UX layouts.</p>
+    </div>
+    <div class="col-box">
+      <h3>Responsive Design</h3>
+      <p>Optimized for mobile, tablet, and desktop with full responsiveness.</p>
+    </div>
+  </section>
+
+  <section class="section-split">
+    <div class="animated-box">
+      <div class="overlay-content">
+        <h2>Neon Gradient Box</h2>
+        <p>Animated vibrant gradient with text overlay</p>
+      </div>
+    </div>
+    <div class="content">
+      <h3>Split Section</h3>
+      <p>This section shows a modern cyberpunk-inspired design with an animated gradient box and descriptive content for a stylish landing page.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Charitha — All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
